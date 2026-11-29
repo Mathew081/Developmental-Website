@@ -189,6 +189,10 @@ const Intro = ({ onUnlock }) => {
                 )}
               </div>
 
+                <p className=" text-xs italic leading-relaxed text-[#333333]/65">
+                  2006 December babies are quite special, aren't they? Maybe the 5th is worth remembering. ♡
+                </p>
+
               <button
                 type="submit"
                 className="group mt-5 inline-flex w-full items-center justify-center gap-3 border border-[#333333] px-6 py-4 text-xs font-semibold uppercase tracking-[0.2em] transition duration-300 hover:bg-[#333333] hover:text-[#ffdddf]"
